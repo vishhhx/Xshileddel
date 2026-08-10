@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "xshield-504612",
+  "private_key_id": "7a232a3f2a4d813048ed486efb2ac2db8ef6f544",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCuhGwgyNg2nq7B\nbRy//+poTfQqxdDc2EIlIamrIfPAK1gbcCQXa34W/faH/dXFUuUpaUvWmC/SiG3H\nThqrE8UZcuF6W1xXSOQekbXAkBz7PDO/q3GPlQOyuD/HPJdCO84W38TTXvL+sJT9\nnxGMeZM7Pbubed3RMVyHYWhIxNHXPt04OTfOWA/UmRHmnBqdm6jim2IIVlDISFHO\n7/v4TaQo1yyTID/ZV96w3+qmWHkxzIs6WyPwD3HEiY4KjRQpeCOOOBagzNoiaU4r\nRDGjV5KM6rruWldMN0AeeAVH7qAJr0jvGnvwX0r6T5Vgn8KvOVOFhzYZXVtowPHq\nSRK8Fq37AgMBAAECggEAPAXOnL4HY03ThDJvg3fVGvfIxVdRHUwB//xiezoLuGoP\n/SvmNeniLa0+eAptVldK+yG8lDu2ov4KZ9Sspm9/yF9zPp6ilWC8GOl7rhXC6gQM\nNl2UitIxOexV/0QPMBgaq1JeQ2ayQ7ffHpXxtrNv2J3EY1aYXKVSEjwF3pVXKOTj\nyQGDw/Il8+vQNHW5NmnJ8d+VfnfVN7BKydvfkYK+W9DO7pLL7cJrchBSGkGTMgVs\nb7wGKD9aBPEBMjKBhVLC5/N6fYDP4x4g3fRZqd299ku9ZIwIkHJz7Tmr/OpQPucm\nwJm0OLMiiRIeoqaygxpHo8n6X0hyE1l7I0X3CDncAQKBgQDmW2/aJhK1qpzQ/50e\nyEeVmLuKWlxhaeqCRb3lbFUR4lmKvNxxdbvNTn3GuEG1q8+/tC5k1fD7jws1ND6p\n7yGtNFBz+5skDN2Sp6No/RnKSWlPfa5qZaBXavU6qOiJN6P0B/sEaAN/ueNvWSUB\nLwt0ZQaHRTSlj3DyLwG4sKdJ+wKBgQDB8bKdMNDA1tXV/h1c1bKQdirr8jgEjjQU\nE2JaFZ+/Rb609s0QtDVsdX6mq0tfGcpc/iSMN9RlxYV0hLIlm9qy5oEXMzynwfeP\nJseFtmR9cmLmf8/OwL8kztGI/11YgM/lnuzCKaySAK7u2ipoE0gggqbDIfhelNmP\nI0J28PTsAQKBgQCCXy+ftDqUjHnyIyjmeg1hki5Z8Cgmjc5Gang99yDyXTu2NItC\nv5JJcOnoZPHzgsiyQ6SaNycLCHscYnQwswFJSLlb2wOD1LA2RyBJ1C0beo7aiVQE\nLX4g24zs5RmuR0pIW5fqd3+7cxZQN5Ck6d4+wsp+FmHkbZlLx+TehUQ4rwKBgQCo\nwelLwihDRCz5cY6XMxOXhFtAx5lazWofdeaEwIAqbUPOL1qsiEJcR7iWykJhVA2z\n8ShYIlRc4gyIINbqxrz8Inp9d4X161/AXlwKy3SRe7D3JIvsOeeY3aWR8bKFykAc\na7dUE/MncBTHnWp8+Rovv7/f13VIx3ivhlzVJkHYAQKBgQDKknrhTnU7bJNBxUmA\nAcumbjnAb5OYSJl2j80Toi7t1K82BmSyuRs6ki1VPmmB4x7DaM6XZDTISN5AWoOl\nZ/TlNSex17J5lzEjHG4YAxanLK2Cog/OBfCog353IQljnG4MC/ejQ+AOevKdAIKR\nVGFyhq3kVTIHxqdFTGISS6dvng==\n-----END PRIVATE KEY-----\n",
+  "client_email": "xshield-backend@xshield-504612.iam.gserviceaccount.com",
+  "client_id": "107699706990732459699",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/xshield-backend%40xshield-504612.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
